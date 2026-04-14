@@ -1,0 +1,8 @@
+# IDE
+.idea/
+*.swp
+# NODE
+node_modules/
+# SECRETS
+.env
+config/credentials.yml
